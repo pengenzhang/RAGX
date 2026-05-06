@@ -1,0 +1,18 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic==2.9.2
+pydantic-settings==2.5.2
+python-multipart==0.0.9
+PyMuPDF==1.24.10
+chromadb==1.5.7
+numpy==2.2.6
+Pillow==11.0.0
+paddleocr==3.2.0
+openai==1.51.2
+python-docx==1.1.2
+ragas==0.2.5
+datasets==3.3.2
+# FlagEmbedding 为可选依赖（BGE-Reranker 需要），安装前需确保 torch 可用
+# FlagEmbedding>=1.2.0
+sqlalchemy==2.0.35
+redis==5.2.0

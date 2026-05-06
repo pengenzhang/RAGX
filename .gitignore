@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.env.*
+
+# IDE
+.idea/
+*.swp
+*.swo
+
+# Claude Code (local settings, skills)
+.claude/
+
+# Data
+data/uploads/*
+data/metadata/*
+data/chroma/*
+!data/uploads/.gitkeep
+!data/metadata/.gitkeep
+!data/chroma/.gitkeep
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log

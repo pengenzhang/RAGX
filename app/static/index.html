@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RAGX 文档问答</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="app-layout">
+
+    <!-- 左侧面板：文档管理 -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h1>RAGX</h1>
+        <p class="tagline">文档智能问答</p>
+      </div>
+
+      <section class="section">
+        <h2>上传文档</h2>
+        <form id="upload-form">
+          <input id="pdf-file" type="file" accept=".pdf,.txt,.md,.docx" required />
+          <button type="submit">上传并建索引</button>
+        </form>
+        <p id="upload-message" class="hint"></p>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <h2>文档列表</h2>
+          <button id="refresh-docs" type="button" class="ghost">刷新</button>
+        </div>
+
+        <!-- 检索模式选择 -->
+        <div class="mode-selector">
+          <label class="mode-option">
+            <input type="radio" name="mode" value="all" checked />
+            <span>全部文档</span>
+          </label>
+          <label class="mode-option">
+            <input type="radio" name="mode" value="single" />
+            <span>单文档</span>
+          </label>
+          <label class="mode-option">
+            <input type="radio" name="mode" value="multi" />
+            <span>多文档</span>
+          </label>
+        </div>
+
+        <div id="documents" class="document-list"></div>
+      </section>
+    </aside>
+
+    <!-- 右侧面板：对话区域 -->
+    <main class="chat-area">
+      <div id="conversation" class="conversation">
+        <div class="welcome">
+          <p>上传文档并选择检索模式后，在下方输入问题开始提问。</p>
+        </div>
+      </div>
+
+      <div class="input-bar">
+        <form id="ask-form" class="ask-form">
+          <textarea id="question" rows="2" placeholder="输入问题..." required></textarea>
+          <button type="submit" id="ask-btn">发送</button>
+        </form>
+      </div>
+    </main>
+
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

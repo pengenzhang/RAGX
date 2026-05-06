@@ -1,0 +1,57 @@
+{"doc_id":"doc_6404657041c6","question":"伟大抗战精神的内涵包括什么","expected_pages":[3],"expected_keywords":["爱国情怀","民族气节","英雄气概","必胜信念"],"should_refuse":false}
+{"doc_id":"doc_6404657041c6","question":"纪念活动的目的是什么","expected_pages":[3],"expected_keywords":["铭记历史","缅怀先烈","珍爱和平","开创未来"],"should_refuse":false}
+{"doc_id":"doc_6404657041c6","question":"阅兵式的主题是什么","expected_pages":[3],"expected_keywords":["抗战伟大胜利","抗战伟大精神"],"should_refuse":false}
+{"doc_id":"doc_6404657041c6","question":"百团大战有什么历史意义","expected_pages":[3],"expected_keywords":["粉碎了日军囚笼政策","振奋了全国人民夺取抗战胜利的信心"],"should_refuse":false}
+{"doc_id":"doc_6404657041c6","question":"纵深推进全国统一大市场建设的基本要求是什么","expected_pages":[3],"expected_keywords":["统一市场基础制度","统一市场基础设施","统一政府行为尺度","统一市场监管执法","统一要素资源市场","持续扩大对内对外开放"],"should_refuse":false}
+{"doc_id":"doc_6404657041c6","question":"市场准入负面清单制度最核心的要求是什么","expected_pages":[3],"expected_keywords":["非禁即入"],"should_refuse":false}
+{"doc_id":"doc_6404657041c6","question":"海南自由贸易港的基本特征是什么","expected_pages":[4],"expected_keywords":["一线放开","二线管住","岛内自由"],"should_refuse":false}
+{"doc_id":"doc_6404657041c6","question":"海南自由贸易港的战略定位是什么","expected_pages":[4],"expected_keywords":["全面深化改革开放试验区","国家生态文明试验区","国际旅游消费中心","国家重大战略服务保障区"],"should_refuse":false}
+{"doc_id":"doc_6404657041c6","question":"中央城市工作会议提出的5个转变是什么","expected_pages":[4],"expected_keywords":["以人为本","集约高效","特色发展","治理投入","统筹协调"],"should_refuse":false}
+{"doc_id":"doc_6404657041c6","question":"自我革命是什么历史周期率的第二个答案","expected_pages":[4],"expected_keywords":["跳出治乱兴衰历史周期率的第二个答案"],"should_refuse":false}
+{"doc_id":"doc_6404657041c6","question":"推进我国宗教中国化的重要性是什么","expected_pages":[5],"expected_keywords":["促进宗教和顺","民族和睦","社会和谐","国家长治久安"],"should_refuse":false}
+{"doc_id":"doc_6404657041c6","question":"全球治理倡议的五大核心原则是什么","expected_pages":[6],"expected_keywords":["主权平等","国际法治","多边主义","以人为本","行动导向"],"should_refuse":false}
+{"doc_id":"doc_6404657041c6","question":"上海精神是什么","expected_pages":[6],"expected_keywords":["互信","互利","平等","协商","尊重多样文明","谋求共同发展"],"should_refuse":false}
+{"doc_id":"doc_6404657041c6","question":"中国—中亚精神的内涵是什么","expected_pages":[6],"expected_keywords":["互尊","互信","互利","互助"],"should_refuse":false}
+{"doc_id":"doc_6404657041c6","question":"构建周边命运共同体的共同愿景是什么","expected_pages":[7],"expected_keywords":["和平","安宁","繁荣","美丽","友好"],"should_refuse":false}
+{"doc_id":"doc_6404657041c6","question":"亚太经合组织第一阶段会议提出了哪些建议","expected_pages":[7],"expected_keywords":["维护多边贸易体制","开放型区域经济环境","产业链供应链稳定畅通","贸易数字化绿色化","普惠包容发展"],"should_refuse":false}
+{"doc_id":"doc_6404657041c6","question":"中美经贸关系的本质是什么","expected_pages":[7],"expected_keywords":["互利共赢"],"should_refuse":false}
+{"doc_id":"doc_6404657041c6","question":"一个中国原则的基本涵义是什么","expected_pages":[8],"expected_keywords":["世界上只有一个中国","台湾是中国领土不可分割的一部分","中华人民共和国政府是代表全中国的唯一合法政府"],"should_refuse":false}
+{"doc_id":"doc_6404657041c6","question":"中东问题的核心是什么","expected_pages":[8],"expected_keywords":["巴勒斯坦问题"],"should_refuse":false}
+{"doc_id":"doc_6404657041c6","question":"文档是否提到量子计算芯片制程","expected_pages":[],"expected_keywords":[],"should_refuse":true}
+{"doc_id":"doc_6404657041c6","question":"这里有没有诺贝尔物理学奖得主名单","expected_pages":[],"expected_keywords":[],"should_refuse":true}
+{"doc_id":"doc_4c6fb3b61f37","question":"课程设计围绕什么预训练模型展开","expected_pages":[1],"expected_keywords":["BERT"],"should_refuse":false}
+{"doc_id":"doc_4c6fb3b61f37","question":"实验重点展示了自然语言理解任务的哪些流程","expected_pages":[1],"expected_keywords":["数据预处理","分词表示","模型推理"],"should_refuse":false}
+{"doc_id":"doc_4c6fb3b61f37","question":"BERT问答模型的输入形式是什么","expected_pages":[1],"expected_keywords":["[CLS] Question [SEP] Context [SEP]"],"should_refuse":false}
+{"doc_id":"doc_4c6fb3b61f37","question":"BERT 在问答任务中如何输出答案","expected_pages":[1],"expected_keywords":["起始位置","结束位置"],"should_refuse":false}
+{"doc_id":"doc_4c6fb3b61f37","question":"BERT 基于什么架构","expected_pages":[1],"expected_keywords":["Transformer"],"should_refuse":false}
+{"doc_id":"doc_4c6fb3b61f37","question":"BERT 分词器能够把英文文本切成什么单元","expected_pages":[1],"expected_keywords":["子词单元","Subword"],"should_refuse":false}
+{"doc_id":"doc_4c6fb3b61f37","question":"Word2Vec 和 GloVe 实验的作用是什么","expected_pages":[1],"expected_keywords":["分布式语义表示","BERT 表示方式奠定基础"],"should_refuse":false}
+{"doc_id":"doc_4c6fb3b61f37","question":"文本预处理主要包括什么","expected_pages":[1],"expected_keywords":["去除标点符号","统一为小写","多余空格处理"],"should_refuse":false}
+{"doc_id":"doc_4c6fb3b61f37","question":"实验采用的数据源是什么","expected_pages":[1],"expected_keywords":["本地英文文本"],"should_refuse":false}
+{"doc_id":"doc_6404657041c6","question":"二十届四中全会最重要的成果是什么","expected_pages":[2],"expected_keywords":["《中共中央关于制定国民经济和社会发展第十五个五年规划的建议》"],"should_refuse":false}
+{"doc_id":"doc_6404657041c6","question":"中国式现代化的12个表述中，现代化产业体系被称为什么","expected_pages":[2],"expected_keywords":["中国式现代化的物质技术基础"],"should_refuse":false}
+{"doc_id":"doc_6404657041c6","question":"在中国式现代化的12个表述中，强大国内市场被称为什么","expected_pages":[2],"expected_keywords":["中国式现代化的战略依托"],"should_refuse":false}
+{"doc_id":"doc_6404657041c6","question":"我国经济长期向好的四个优势是什么","expected_pages":[2],"expected_keywords":["中国特色社会主义制度优势","超大规模市场优势","完整产业体系优势","丰富人才资源优势"],"should_refuse":false}
+{"doc_id":"doc_6404657041c6","question":"十五五时期在基本实现社会主义现代化进程中具有什么地位","expected_pages":[2],"expected_keywords":["承前启后的重要地位","夯实基础、全面发力的关键时期"],"should_refuse":false}
+{"doc_id":"doc_6404657041c6","question":"外商来华投资在中国发展中发挥了哪些作用","expected_pages":[3],"expected_keywords":["带动了中国经济增长和就业","促进了中国技术和管理进步","助推了中国改革开放"],"should_refuse":false}
+{"doc_id":"doc_6404657041c6","question":"设立台湾光复纪念日的目的包括什么","expected_pages":[4],"expected_keywords":["维护世界反法西斯战争胜利成果和战后国际秩序","展现坚持一个中国原则","弘扬爱国主义精神"],"should_refuse":false}
+{"doc_id":"doc_6404657041c6","question":"中央八项规定的定位是什么","expected_pages":[4],"expected_keywords":["徙木立信之举","新时代管党治党的标志性措施"],"should_refuse":false}
+{"doc_id":"doc_6404657041c6","question":"中央城市工作会议提出的重点任务是什么","expected_pages":[4],"expected_keywords":["优化现代化城市体系","创新城市","宜居城市","美丽城市","韧性城市","文明城市","智慧城市"],"should_refuse":false}
+{"doc_id":"doc_6404657041c6","question":"新时代党的治疆方略在新疆工作中的定位是什么","expected_pages":[5],"expected_keywords":["做好新时代新疆工作的纲和魂","做好新疆工作的根本遵循"],"should_refuse":false}
+{"doc_id":"doc_6404657041c6","question":"新疆工作的总目标是什么","expected_pages":[5],"expected_keywords":["社会稳定和长治久安"],"should_refuse":false}
+{"doc_id":"doc_6404657041c6","question":"《中华人民共和国民营经济促进法》的地位是什么","expected_pages":[5],"expected_keywords":["我国第一部专门关于民营经济发展的基础性法律"],"should_refuse":false}
+{"doc_id":"doc_6404657041c6","question":"100年来党的工运事业理论创新和实践发展的最重要成果是什么","expected_pages":[5],"expected_keywords":["中国特色社会主义工会发展道路"],"should_refuse":false}
+{"doc_id":"doc_6404657041c6","question":"上合组织在建设和合作中取得的四个率先是什么","expected_pages":[6],"expected_keywords":["率先建立边境地区军事领域信任机制","率先启动共建一带一路合作","率先缔结长期睦邻友好合作条约","率先提出共商共建共享的全球治理观"],"should_refuse":false}
+{"doc_id":"doc_6404657041c6","question":"亚太经合组织的目标宗旨是什么","expected_pages":[7],"expected_keywords":["促进贸易和投资自由化便利化","支持经济增长和繁荣"],"should_refuse":false}
+{"doc_id":"doc_6404657041c6","question":"中俄战略协作精神的内核是什么","expected_pages":[7],"expected_keywords":["永久睦邻友好","全面战略协作","互利合作共赢"],"should_refuse":false}
+{"doc_id":"doc_6404657041c6","question":"中欧建交50年来的重要经验和启示是什么","expected_pages":[8],"expected_keywords":["相互尊重","求同存异","开放合作","互利共赢"],"should_refuse":false}
+{"doc_id":"doc_6404657041c6","question":"金砖国家领导人峰会提出的3点建议是什么","expected_pages":[8],"expected_keywords":["坚持多边主义","坚持开放共赢","坚持团结合作"],"should_refuse":false}
+{"doc_id":"doc_6404657041c6","question":"文档是否提到NBA总冠军","expected_pages":[],"expected_keywords":[],"should_refuse":true}
+{"doc_id":"doc_6404657041c6","question":"文档中是否推荐了治疗感冒的具体药物","expected_pages":[],"expected_keywords":[],"should_refuse":true}
+{"doc_id":"doc_4c6fb3b61f37","question":"BERT问答模型的核心机制是什么","expected_pages":[1],"expected_keywords":["自注意力","Self-Attention"],"should_refuse":false}
+{"doc_id":"doc_4c6fb3b61f37","question":"BERT的预训练目标包括哪两个","expected_pages":[1],"expected_keywords":["Masked Language Model","Next Sentence Prediction"],"should_refuse":false}
+{"doc_id":"doc_4c6fb3b61f37","question":"BERT问答模型中Segment Embedding的作用是什么","expected_pages":[1],"expected_keywords":["区分输入序列中属于问题部分和文本部分的token"],"should_refuse":false}
+{"doc_id":"doc_4c6fb3b61f37","question":"实验演示中使用的Context文本内容是什么","expected_pages":[1],"expected_keywords":["BERT is a pre-trained language model developed by Google","based on the Transformer architecture"],"should_refuse":false}
+{"doc_id":"doc_4c6fb3b61f37","question":"What is BERT based on 的正确答案是什么","expected_pages":[1],"expected_keywords":["transformer architecture"],"should_refuse":false}
+{"doc_id":"doc_4c6fb3b61f37","question":"实验的软件环境包括哪些","expected_pages":[1],"expected_keywords":["Python 3.9","PyCharm","Anaconda","PyTorch"],"should_refuse":false}
+{"doc_id":"doc_4c6fb3b61f37","question":"后续工作可以在什么基础上进一步提升模型表现","expected_pages":[1],"expected_keywords":["引入标准问答数据集进行微调训练"],"should_refuse":false}
