@@ -9,14 +9,12 @@ build/
 # Environment
 .env
 .env.*
+!.env.example
 
 # IDE
 .idea/
 *.swp
 *.swo
-
-# Claude Code (local settings, skills)
-.claude/
 
 # Data
 data/uploads/*

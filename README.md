@@ -1,4 +1,78 @@
-# RAGX：项目讲解版 README
+# RAGX：OCR + RAG 文档问答系统
+
+一个面向文档问答场景的 **OCR + RAG** 系统。上传文档（PDF/TXT/MD/DOCX）后，系统自动解析、分块、建索引，支持混合检索 + 重排 + 拒答 + LLM 生成，返回带引用页码的答案。配有完整的面试问答笔记，帮助理解 RAG 各环节的设计思路。
+
+## 快速开始
+
+### 1. 前置条件
+
+- **Python** 3.10~3.12（PaddleOCR/torch 兼容性最好）
+- **Redis** ≥ 6.x（可选，不配也能跑，仅影响检索缓存）
+
+### 2. 环境 & 依赖
+
+```bash
+python -m venv venv                          # 创建虚拟环境
+venv\Scripts\activate   # Windows           # 激活
+source venv/bin/activate # macOS/Linux
+
+pip install -r requirements.txt              # 安装依赖
+# 国内镜像: pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+```
+
+### 3. 配置 API Key
+
+```bash
+cp .env.example .env   # 创建 .env（.env 已在 .gitignore 中，需要你手动新建）
+```
+
+**唯一必填项** — 阿里云百炼 API Key：
+
+```ini
+DASHSCOPE_API_KEY=sk-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+```
+
+> 不配 Key 也能启动，但 LLM 会退化为拼接原文，Embedding 退化为 Hash 向量，检索精度大幅下降。
+
+获取方式：[阿里云百炼](https://bailian.console.aliyun.com/) → 开通模型服务 → 创建 API Key。
+
+可选修改项（`.env` 中均有默认值）：
+
+```ini
+LLM_MODEL=qwen3.6-flash          # 默认，也可换 qwen3-max
+REDIS_URL=redis://localhost:6379/0   # 不配则缓存自动降级
+RERANK_MODE=bge                  # 需额外安装 FlagEmbedding + torch
+```
+
+### 4. 运行
+
+```bash
+python run.py
+# 或 uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
+```
+
+浏览器打开 `http://localhost:8000` → 上传文档 → 提问。
+
+```bash
+# 健康检查
+curl http://localhost:8000/health   # → {"status": "ok"}
+```
+
+### 5. Docker（可选）
+
+```bash
+docker compose up --build
+```
+
+### 6. 可选依赖
+
+- **PaddleOCR**（已含在 requirements.txt，首次运行自动下载 15MB 模型）
+  - Windows 安装报错时：先 `pip install paddlepaddle==3.0.0b1 -i https://www.paddlepaddle.org.cn/packages/stable/cpu/`
+- **BGE Reranker**：`pip install torch --index-url https://download.pytorch.org/whl/cpu && pip install FlagEmbedding>=1.2.0`，然后在 `.env` 设 `RERANK_MODE=bge`
+
+---
+
+## 项目架构速览
 
 FastAPI 入口
   ├─ app/main.py           — 应用创建、静态文件挂载、路由注册
